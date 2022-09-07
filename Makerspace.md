@@ -1,1 +1,0 @@
-Hier befinden (bald) sich wichtige Informationen zum Maker Space.
