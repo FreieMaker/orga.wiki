@@ -1,1 +1,1 @@
-Hier befinden sich wichtige Informationen zum Maker Space.
+Hier befinden (bald) sich wichtige Informationen zum Maker Space.
